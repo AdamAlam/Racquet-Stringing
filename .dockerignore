@@ -1,0 +1,11 @@
+.dockerignore
+.env*.local
+.env.production
+.git
+.gitignore
+.next
+.claude
+node_modules
+README.md
+Caddyfile
+docker-compose.yml

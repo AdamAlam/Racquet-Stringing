@@ -30,12 +30,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
-.vercel
+# env files — NEVER commit real secrets
+.env
+.env*.local
+.env.production
+!.env*.example
 
 # typescript
-*.tsbuildinfo
+*.tsbuildinf
 next-env.d.ts

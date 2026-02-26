@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1)",
+      "Bash(npx create-next-app@latest tmp-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1)",
+      "Bash(cd /Users/adamalam/Developer/stringing/tmp-app && cp -r . .. --parents 2>/dev/null; find tmp-app -maxdepth 1 -not -name 'tmp-app' | while read f; do mv \"$f\" .; done 2>&1 || true; ls)",
+      "Bash(cd /Users/adamalam/Developer/stringing && cp -r tmp-app/. . && rm -rf tmp-app && ls)",
+      "Bash(npx shadcn@latest init --defaults --yes 2>&1)",
+      "Bash(sudo chown -R 501:20 \"/Users/adamalam/.npm\" 2>&1)",
+      "Bash(npm cache clean --force 2>&1 || true && npx --yes shadcn@latest init --defaults 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npx shadcn@latest init --defaults --yes 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npx shadcn@latest add button input label select checkbox textarea card table badge form calendar popover --yes 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install @supabase/supabase-js @supabase/ssr date-fns react-hook-form @hookform/resolvers zod 2>&1)",
+      "Bash(npx tsc --noEmit 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install --save-dev typescript 2>&1)",
+      "Bash(node node_modules/typescript/bin/tsc --noEmit 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install next@latest 2>&1)",
+      "Bash(rm node_modules/.bin/next && ln -s ../next/dist/bin/next node_modules/.bin/next && ls -la node_modules/.bin/next)",
+      "Bash(NEXT_PUBLIC_SUPABASE_URL=https://placeholder.supabase.co NEXT_PUBLIC_SUPABASE_ANON_KEY=placeholder npm run build 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npm install --save-dev vitest @vitejs/plugin-react @testing-library/react @testing-library/user-event @testing-library/jest-dom jsdom 2>&1)",
+      "Bash(npm run test:run 2>&1)",
+      "Bash(npm_config_cache=/tmp/npm-cache npx shadcn@latest add command --yes 2>&1)"
+    ]
+  }
+}

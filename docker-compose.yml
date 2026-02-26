@@ -1,0 +1,25 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        # Public vars baked into the Next.js bundle at build time
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+    restart: unless-stopped
+    environment:
+      # Public vars (also needed at runtime for SSR)
+      NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+      # Server-only secrets — never baked into the image
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL}
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+    expose:
+      - "3000"
+    networks:
+      - web
+
+networks:
+  web:
+    external: true
